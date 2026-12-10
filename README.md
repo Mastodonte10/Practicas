@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Práctica 12: Herencia, Polimorfismo, Clases Abstractas e Interfaces
 **Introducción a las Ciencias de la Computación (Semestre 2027-1)**  
 **Facultad de Ciencias, UNAM**
@@ -168,3 +169,8 @@ Supón que en `asegurarExpressPendientes()` alguien convierte directamente cada 
 
 Agrega aquí cualquier observación sobre el desarrollo de la práctica (decisiones de diseño en `EnvioInternacional` o `Asegurable`, dificultades encontradas, etc.).
 > [Escribe aquí tus comentarios]
+=======
+Practicas de ICC
+Repositorio con las practicas de la materia Introduccion a Ciencias de la Computacion.
+Autor: Luis Angel López Perez
+>>>>>>> 58f852808874c4ca35da2d254bdac85a0f243ade
